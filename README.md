@@ -10,7 +10,7 @@ Cette version est une **démo autonome** : un seul fichier `index.html`, aucune 
 
 ## Essayer
 
-- En ligne : *(ajoutez ici le lien GitHub Pages ou Vercel)*
+- En ligne : [https://rgarbati-source.github.io/World-Crusher-App---DEMO/](https://rgarbati-source.github.io/World-Crusher-App---DEMO/) *(une fois GitHub Pages activé)*
 - En local : ouvrez `index.html` dans un navigateur, ou lancez `python3 -m http.server` dans ce dossier puis allez sur http://localhost:8000.
 
 À l’ouverture, trois entrées possibles :

@@ -10,7 +10,7 @@ This is a **standalone demo**: a single `index.html`, no dependencies, no server
 
 ## Try it
 
-- Online: *(add your GitHub Pages or Vercel link here)*
+- Online: [https://rgarbati-source.github.io/World-Crusher-App---DEMO/](https://rgarbati-source.github.io/World-Crusher-App---DEMO/) *(once GitHub Pages is enabled)*
 - Locally: open `index.html` in a browser, or run `python3 -m http.server` in this folder and go to http://localhost:8000.
 
 On first load you get three ways in:
